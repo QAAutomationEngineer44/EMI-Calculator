@@ -130,6 +130,6 @@ This project is open-source and available under the MIT License.
 ## 👨‍💻 Author
 
 Your Name
-GitHub: https://github.com/your-username
+GitHub: https://github.com/QAAutomationEngineer44
 
 ---
